@@ -1,0 +1,20 @@
+{
+  "name": "poyo",
+  "package": "poyo",
+  "version": "1.0.0",
+  "title": "مكتبة poyo — مكتبة poyo للغة APL للغة APL",
+  "description": "مكتبة poyo للغة APL. كلمات عربية للغة APL تلف حزمة poyo.",
+  "entry": "poyo_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "poyo"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "poyo"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-poyo"
+}
