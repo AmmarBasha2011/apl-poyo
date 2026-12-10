@@ -3,7 +3,7 @@
  "package": "poyo",
  "version": "1.0.0",
  "title": "مكتبة poyo للغة APL",
- "description": "مكتبة poyo للغة APL. كلمات عربية للغة APL تلف حزمة poyo.",
+ "description": "تحليل YAML بخفّة بأسماء عربية: النصوص والتحقق والقراءة.",
  "entry": "poyo_funcs.py",
  "license": "PSF-2.0",
  "python": ">=3.9",
